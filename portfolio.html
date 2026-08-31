@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Portfolio</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+    <!-- ================= CSS ================= -->
+
+    <style>
+
+        body {
+            background: gray;
+            font-family: Arial, sans-serif;
+            color: whitesmoke;
+        }
+
+        .navbar {
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+
+        .navbar-brand {
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .nav-link {
+            font-size: 18px;
+            margin-left: 10px;
+            transition: .3s;
+        }
+
+        .nav-link:hover {
+            color: #0d6efd !important;
+        }
+
+
+        /* Profile Image */
+
+        img {
+            border: 5px solid #0d6efd;
+            transition: .4s;
+        }
+
+        img:hover {
+            transform: scale(1.05);
+        }
+
+
+        /* Headings */
+
+        h1, h2 {
+            font-weight: bold;
+        }
+
+        h2 {
+            color: #0d6efd;
+        }
+
+
+        /* Buttons */
+
+        .btn {
+            margin: 5px;
+            transition: .3s;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+        }
+
+
+        /* Cards */
+
+        .card {
+            border: none;
+            border-radius: 15px;
+            transition: .4s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 20px rgba(0,0,0,.2);
+        }
+
+
+        /* Card Title */
+
+        .card-title {
+            color: #0d6efd;
+            font-weight: bold;
+        }
+
+
+        /* Contact Form */
+
+        .form-control {
+            border-radius: 10px;
+        }
+
+        .form-control:focus {
+            box-shadow: 0 0 10px rgba(13,110,253,.4);
+        }
+
+
+        /* Footer */
+
+        footer {
+            margin-top: 50px;
+            font-size: 16px;
+        }
+
+
+        /* Responsive */
+
+        @media(max-width:768px) {
+
+            h1 {
+                font-size: 30px;
+                text-align: center;
+            }
+
+            h2 {
+                text-align: center;
+            }
+
+            img {
+                margin-bottom: 20px;
+                border: 2px solid skyblue;
+            }
+
+            .btn {
+                width: 100%;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="#home">
+            My Portfolio
+        </a>
+
+
+        <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menu">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+
+        <div class="collapse navbar-collapse" id="menu">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="#home">
+                        Home
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">
+                        About
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#projects">
+                        Projects
+                    </a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">
+                        Contact
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+
+<!-- ================= HOME SECTION ================= -->
+
+<section id="home">
+
+    <div class="container mt-5">
+
+        <div class="row align-items-center">
+
+
+            <div class="col-md-5 text-center">
+
+                <img src="myself.jpeg"
+                     class="img-fluid img-thumbnail rounded-circle"
+                     alt="Profile Picture"
+                     width="230">
+
+            </div>
+
+
+            <div class="col-md-7">
+
+                <p id="greeting" class="fw-bold mt-3"></p>
+
+                <p id="datetime"></p>
+
+
+                <h1 class="fs-6">
+
+                    Hello, I'm
+                    <span class="text-dark">
+                        Umeprue Marma
+                    </span>,
+
+                    a passionate student who enjoys
+                    learning new technologies and improving
+                    programming skills.
+
+                    I am interested in Web Development and
+                    always eager to explore creative ideas
+                    through coding.
+
+                </h1>
+
+
+                <h4 class="text-warning">
+
+                    Student | Beginner Web Developer
+
+                </h4>
+
+
+                <p>
+
+                    Welcome to my personal portfolio website.
+                    Here you can know about me, my projects,
+                    and my contact information.
+
+                </p>
+
+
+                <a href="#about"
+                   class="btn btn-primary">
+
+                    About Me
+
+                </a>
+
+
+                <a href="#projects"
+                   class="btn btn-success">
+
+                    Projects
+
+                </a>
+
+
+                <a href="#contact"
+                   class="btn btn-dark">
+
+                    Contact Me
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= ABOUT SECTION ================= -->
+
+<section id="about">
+
+    <div class="container mt-5">
+
+        <h2 class="text-center mb-4 text-light">
+            About Me
+        </h2>
+
+
+        <div class="card shadow p-4">
+
+            <h4>👋 Who Am I?</h4>
+
+            <p>
+
+                Hello! My name is
+                <b>Umeprue Marma</b>.
+
+                I am a dedicated and enthusiastic student
+                and a beginner web developer with a strong
+                interest in technology and web development.
+
+                I enjoy learning HTML, CSS, JavaScript,
+                Java, and solving programming problems.
+
+                My goal is to become a skilled software
+                developer and continuously improve my knowledge.
+
+            </p>
+
+
+            <hr>
+
+
+            <h4>🎓 Education</h4>
+
+            <ul>
+
+                <li>Program : B.Sc</li>
+
+                <li>
+                    Department :
+                    Computer Science & Engineering (CSE)
+                </li>
+
+                <li>
+                    University/College :
+                    Premier University, Chattogram
+                </li>
+
+                <li>
+                    Current Semester :
+                    3<sup>rd</sup>
+                </li>
+
+            </ul>
+
+
+            <hr>
+
+
+            <h4>💻 Skills</h4>
+
+            <ul>
+
+                <li>HTML ⭐⭐☆</li>
+
+                <li>CSS ⭐☆☆</li>
+
+                <li>Bootstrap ⭐⭐☆</li>
+
+                <li>JavaScript ⭐☆☆</li>
+
+                <li>Java ⭐☆☆</li>
+
+                <li>C Programming ⭐⭐⭐</li>
+
+            </ul>
+
+
+            <hr>
+
+
+            <h4>🎯 Career Goal</h4>
+
+            <p>
+
+                My goal is to become a skilled Software Engineer
+                and build modern, user-friendly websites
+                and applications.
+
+            </p>
+
+
+            <hr>
+
+
+            <h4>Hobbies</h4>
+
+            <ul>
+
+                <li> Coding</li>
+
+                <li>Drawing and Dancing</li>
+
+            </ul>
+
+        </div>
+
+
+        <div class="text-center mt-4">
+
+            <a href="#projects"
+               class="btn btn-success">
+
+                View My Projects
+
+            </a>
+
+            <a href="#contact"
+               class="btn btn-dark">
+
+                Contact Me
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= PROJECTS SECTION ================= -->
+
+<section id="projects">
+
+    <div class="container mt-5">
+
+        <h2 class="text-center mb-4">
+            My Projects
+        </h2>
+
+
+        <div class="row">
+
+
+            <div class="col-md-4">
+
+                <div class="card shadow p-4">
+
+                    <h4 class="card-title">
+                        Portfolio Website
+                    </h4>
+
+                    <p>
+
+                        A responsive portfolio website
+                        built using HTML, CSS,
+                        Bootstrap and JavaScript.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-4">
+
+                <div class="card shadow p-4">
+
+                    <h4 class="card-title">
+                        Java Project
+                    </h4>
+
+                    <p>
+
+                        A Java-based project created
+                        to practice object-oriented
+                        programming concepts.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-4">
+
+                <div class="card shadow p-4">
+
+                    <h4 class="card-title">
+                        C Programming
+                    </h4>
+
+                    <p>
+
+                        Different programming problems
+                        solved using C programming.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= CONTACT SECTION ================= -->
+
+<section id="contact">
+
+    <div class="container mt-5">
+
+        <h2 class="text-center mb-4">
+            Contact Me
+        </h2>
+
+
+        <div class="row">
+
+
+            <!-- Contact Information -->
+
+            <div class="col-md-5">
+
+                <div class="card shadow p-4">
+
+                    <h4>
+                        📞 Contact Information
+                    </h4>
+
+                    <hr>
+
+
+                    <p>
+                        <strong>Name:</strong>
+                        Umeprue Marma
+                    </p>
+
+
+                    <p>
+                        <strong>Email:</strong>
+                        umepruemarma003@gmail.com
+                    </p>
+
+
+                    <p>
+                        <strong>Phone:</strong>
+                        +8801614395442
+                    </p>
+
+
+                    <p>
+                        <strong>Address:</strong>
+                        Chattogram, Bangladesh
+                    </p>
+
+
+                    <p>
+                        <strong>LinkedIn:</strong>
+                        linkedin.com/in/Umeprue Marma
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- Contact Form -->
+
+            <div class="col-md-7">
+
+                <div class="card shadow p-4">
+
+                    <h4>
+                        Send Me a Message
+                    </h4>
+
+
+                    <form>
+
+
+                        <div class="mb-3">
+
+                            <label class="form-label">
+                                Full Name
+                            </label>
+
+                            <input type="text"
+                                   class="form-control"
+                                   placeholder="Enter your name">
+
+                        </div>
+
+
+
+                        <div class="mb-3">
+
+                            <label class="form-label">
+                                Email Address
+                            </label>
+
+                            <input type="email"
+                                   class="form-control"
+                                   placeholder="Enter your email">
+
+                        </div>
+
+
+
+                        <div class="mb-3">
+
+                            <label class="form-label">
+                                Message
+                            </label>
+
+                            <textarea class="form-control"
+                                      rows="5"
+                                      placeholder="Write your message here..."></textarea>
+
+                        </div>
+
+
+
+                        <button type="submit"
+                                class="btn btn-primary">
+
+                            Send Message
+
+                        </button>
+
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="bg-dark text-white text-center p-3 mt-5">
+
+    © 2026 My Portfolio | All Rights Reserved
+
+</footer>
+
+
+
+<!-- Bootstrap JS -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+<!-- ================= JAVASCRIPT ================= -->
+
+<script>
+
+
+// Greeting and Date/Time
+
+function updateGreetingAndTime() {
+
+
+    let now = new Date();
+
+    let hour = now.getHours();
+
+    let greeting = "";
+
+
+    if (hour >= 5 && hour < 12) {
+
+        greeting = "🌞 Good Morning!";
+
+    }
+
+    else if (hour >= 12 && hour < 17) {
+
+        greeting = "☀️ Good Afternoon!";
+
+    }
+
+    else if (hour >= 17 && hour < 20) {
+
+        greeting = "🌇 Good Evening!";
+
+    }
+
+    else {
+
+        greeting = "🌙 Good Night!";
+
+    }
+
+
+    let greetingElement =
+        document.getElementById("greeting");
+
+    let timeElement =
+        document.getElementById("datetime");
+
+
+    if (greetingElement) {
+
+        greetingElement.innerHTML = greeting;
+
+    }
+
+
+    if (timeElement) {
+
+        timeElement.innerHTML =
+            now.toLocaleString();
+
+    }
+
+}
+
+
+updateGreetingAndTime();
+
+setInterval(updateGreetingAndTime, 1000);
+
+
+
+
+// Contact Form
+
+let form = document.querySelector("form");
+
+
+if (form) {
+
+    form.addEventListener("submit", function(event) {
+
+        event.preventDefault();
+
+        alert(
+            "✅ Thank you! Your message has been sent successfully."
+        );
+
+        form.reset();
+
+    });
+
+}
+
+
+
+
+// Back To Top Button
+
+let topBtn =
+    document.createElement("button");
+
+
+topBtn.innerHTML = "⬆";
+
+topBtn.id = "topBtn";
+
+
+document.body.appendChild(topBtn);
+
+
+
+// Button Style
+
+topBtn.style.position = "fixed";
+
+topBtn.style.bottom = "20px";
+
+topBtn.style.right = "20px";
+
+topBtn.style.display = "none";
+
+topBtn.style.padding = "10px 15px";
+
+topBtn.style.fontSize = "20px";
+
+topBtn.style.border = "none";
+
+topBtn.style.borderRadius = "50%";
+
+topBtn.style.background = "#0d6efd";
+
+topBtn.style.color = "white";
+
+topBtn.style.cursor = "pointer";
+
+
+
+
+// Show / Hide Button
+
+window.onscroll = function() {
+
+
+    if (document.documentElement.scrollTop > 150) {
+
+        topBtn.style.display = "block";
+
+    }
+
+    else {
+
+        topBtn.style.display = "none";
+
+    }
+
+};
+
+
+
+
+// Scroll To Top
+
+topBtn.onclick = function() {
+
+    window.scrollTo({
+
+        top: 0,
+
+        behavior: "smooth"
+
+    });
+
+};
+
+
+</script>
+
+
+</body>
+
+</html>
